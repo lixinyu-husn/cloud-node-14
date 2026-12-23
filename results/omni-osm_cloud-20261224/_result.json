@@ -1,0 +1,65 @@
+{
+  "platform": "OpenStreetMap Nominatim",
+  "items": [
+    {
+      "query": "Beijing",
+      "display_name": "北京市, 中国",
+      "lat": "39.9057136",
+      "lon": "116.3912972"
+    },
+    {
+      "query": "Shanghai",
+      "display_name": "上海市, 中国",
+      "lat": "31.2312707",
+      "lon": "121.4700152"
+    },
+    {
+      "query": "Shanghai",
+      "display_name": "上海市, 黄浦区, 上海市, 200001, 中国",
+      "lat": "31.2323437",
+      "lon": "121.4691024"
+    },
+    {
+      "query": "Guangzhou",
+      "display_name": "广州市, 广东省, 中国",
+      "lat": "23.1288429",
+      "lon": "113.2589581"
+    },
+    {
+      "query": "Tokyo",
+      "display_name": "東京都, 日本",
+      "lat": "35.6768601",
+      "lon": "139.7638947"
+    },
+    {
+      "query": "New York",
+      "display_name": "New York, United States",
+      "lat": "40.7127281",
+      "lon": "-74.0060152"
+    },
+    {
+      "query": "New York",
+      "display_name": "New York, United States",
+      "lat": "43.1561681",
+      "lon": "-75.8449946"
+    },
+    {
+      "query": "London",
+      "display_name": "Greater London, England, United Kingdom",
+      "lat": "51.5074456",
+      "lon": "-0.1277653"
+    },
+    {
+      "query": "London",
+      "display_name": "City of London, Greater London, England, United Kingdom",
+      "lat": "51.5156177",
+      "lon": "-0.0919983"
+    },
+    {
+      "query": "London",
+      "display_name": "London, Southwestern Ontario, Ontario, Canada",
+      "lat": "42.9836747",
+      "lon": "-81.2496068"
+    }
+  ]
+}

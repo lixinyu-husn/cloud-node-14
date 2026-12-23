@@ -1,0 +1,27 @@
+{
+  "id": "omni-osm_cloud-20261224",
+  "status": "ok",
+  "started_at": "2026-12-23T16:27:03+00:00",
+  "finished_at": "2026-12-23T16:27:05+00:00",
+  "duration_sec": 2.2,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "_result.json",
+      "bytes": 1560
+    },
+    {
+      "path": "job.py",
+      "bytes": 1289
+    }
+  ],
+  "stdout_tail": "osm 10\n",
+  "exit_code": 0
+}
