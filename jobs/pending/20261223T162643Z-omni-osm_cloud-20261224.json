@@ -1,0 +1,10 @@
+{
+  "id": "omni-osm_cloud-20261224",
+  "type": "python",
+  "timeout": 180,
+  "payload": {
+    "code": "import os, json, urllib.request, ssl, datetime, concurrent.futures\nOUT = os.environ[\"CLOUD_RESULT_DIR\"]\nCTX = ssl._create_unverified_context()\nUA = {\"User-Agent\": \"OmniVirtualIntel/1.0 (cloud fleet)\"}\ndef getj(u, t=18):\n    req = urllib.request.Request(u, headers=UA)\n    with urllib.request.urlopen(req, timeout=t, context=CTX) as r:\n        return json.loads(r.read(4*1024*1024).decode(\"utf-8\", \"replace\"))\ndef gett(u, t=18):\n    req = urllib.request.Request(u, headers=UA)\n    with urllib.request.urlopen(req, timeout=t, context=CTX) as r:\n        return r.read(4*1024*1024).decode(\"utf-8\", \"replace\")\n\ncities = [\"Beijing\", \"Shanghai\", \"Guangzhou\", \"Tokyo\", \"New York\", \"London\"]\nout = {\"platform\": \"OpenStreetMap Nominatim\", \"items\": []}\nfor c in cities:\n    try:\n        rows = getj(\"https://nominatim.openstreetmap.org/search?q=\" + urllib.parse.quote(c) + \"&format=json&limit=3\", 15)\n        out[\"items\"].extend([{\"query\": c, \"display_name\": x.get(\"display_name\"), \"lat\": x.get(\"lat\"), \"lon\": x.get(\"lon\")} for x in rows])\n    except Exception as e:\n        out[\"items\"].append({\"query\": c, \"error\": str(e)[:150]})\nimport urllib.parse\nopen(os.path.join(OUT, \"_result.json\"), \"w\", encoding=\"utf-8\").write(json.dumps(out, ensure_ascii=False, indent=2))\nprint(\"osm\", len(out[\"items\"]))\n"
+  },
+  "created_at": "2026-12-23T16:26:43+00:00",
+  "created_by": "local-submit"
+}
