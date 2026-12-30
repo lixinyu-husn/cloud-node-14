@@ -1,0 +1,43 @@
+{
+  "id": "v52r-06",
+  "status": "ok",
+  "started_at": "2026-12-30T04:16:03+00:00",
+  "finished_at": "2026-12-30T04:16:10+00:00",
+  "duration_sec": 6.45,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 14083
+    },
+    {
+      "path": "knowledge_wikidata.json",
+      "bytes": 39494
+    },
+    {
+      "path": "news_guardian.json",
+      "bytes": 42147
+    },
+    {
+      "path": "software_coolapk.json",
+      "bytes": 327
+    },
+    {
+      "path": "web_archive_search.json",
+      "bytes": 145392
+    },
+    {
+      "path": "web_crtsh.json",
+      "bytes": 218299
+    }
+  ],
+  "stdout_tail": "DOMAIN knowledge_wikidata 200 \nDOMAIN news_guardian 45 \nDOMAIN web_archive_search 300 \nDOMAIN web_crtsh 2515 \nDOMAIN software_coolapk 0 HTTP Error 567: Unknown Status\n",
+  "exit_code": 0
+}
