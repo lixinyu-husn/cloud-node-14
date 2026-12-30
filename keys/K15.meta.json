@@ -1,0 +1,21 @@
+{
+  "key_id": "K15",
+  "generation": 1,
+  "salt": "217231b6c3825081064bad9209be636b",
+  "owner_name": "wxxl",
+  "owner_uid": "8ccc4b7f-cd5b-4412-a401-dafb5fb673d6",
+  "base_fp": "b10ebd60dc99",
+  "server_repo": "lixinyu-husn/cloud-node-14",
+  "envelope": "keys/K15-gen1.enc",
+  "cron": "14 */2 * * *",
+  "concurrency_group": "eternal-K15",
+  "triad_group": "T05",
+  "triad_role": "C",
+  "peers": [
+    "K13",
+    "K14",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
